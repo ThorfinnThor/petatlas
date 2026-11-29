@@ -4,6 +4,14 @@
   "publisherId": "3037577",
   "products": [
     {
+      "productId": "afp-ball-treat-dispenser",
+      "productName": "Ball & Treat Dispenser für Hunde",
+      "merchantProductId": "3553210",
+      "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Amedia.os.fressnapf.com%2Fproducts-v2%2F7%2F2%2F0%2Fd%2F720d771b0351b8d07bbeddfc69ac0ed754e8b4b8_3553210_0_de_7e3d3aa1484c40519b732dc4a393e3d6.jpg&feedId=44979&k=5e57fe72fd94275b358c45da8dd2712b690f8448",
+      "affiliateUrl": "https://www.awin1.com/pclick.php?p=46971025020&a=3037577&m=14757",
+      "merchantUrl": "https://www.fressnapf.de/ul/p/all-for-paws-intelligenzspielzeug---ball--treat-dispenser-fuer-hunde-3553210/"
+    },
+    {
       "productId": "afp-floating-stick-m",
       "productName": "Hundespielzeug Floating Stick M",
       "merchantProductId": "4188440",
@@ -18,6 +26,14 @@
       "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Amedia.os.fressnapf.com%2Fproducts-v2%2Ff%2F0%2F9%2Fc%2Ff09ca604bf283e9703e58e61b5691414cb780364_4188442_0_de_7db1074936e1413e91ff4756a1570104.jpg&feedId=44979&k=11aede5aa8e1ed7796b975ca70e811dd730a77c2",
       "affiliateUrl": "https://www.awin1.com/pclick.php?p=45947673450&a=3037577&m=14757",
       "merchantUrl": "https://www.fressnapf.de/ul/p/all-for-paws-hunde-flirt-pole-teleskopstab-mit-football-seil-4188442/"
+    },
+    {
+      "productId": "afp-katzenfutter-puzzle",
+      "productName": "Puzzle für Katzenfutter",
+      "merchantProductId": "1349427",
+      "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Amedia.os.fressnapf.com%2Fproducts-v2%2F9%2Fb%2F2%2F5%2F9b254d8700c55d4725f8be020c084db7c63c6517_1349427_0_de_63ea6f53ba6e4734b810e8eace51be61.jpg&feedId=44979&k=96969921327e0ad3aa6f2bfb03745381645a0a1e",
+      "affiliateUrl": "https://www.awin1.com/pclick.php?p=46838903838&a=3037577&m=14757",
+      "merchantUrl": "https://www.fressnapf.de/ul/p/all-for-paws-interaktives-katzenspielzeugpuzzle-katzenfutter-1349427/"
     },
     {
       "productId": "anione-activity-snackboard",
@@ -100,5 +116,5 @@
       "merchantUrl": "https://www.fressnapf.de/ul/p/kong-wobbler-l-1009436/"
     }
   ],
-  "generatedAt": "2026-11-22T11:43:21.964Z"
+  "generatedAt": "2026-11-29T12:16:27.685Z"
 }
